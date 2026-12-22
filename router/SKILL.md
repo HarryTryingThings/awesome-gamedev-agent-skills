@@ -34,6 +34,13 @@ want a longer wind-up, a faster fall or a stronger landing. Try the jump
 before changing gravity. For a full game with a particular look, let `game-loop` start
 and bring in `game-visuals` when working on the scene.
 
+For a living open world, dense town, non-linear trade or delivery routes, start with
+`level-design` and its living-world reference; add `game-ai` for schedules,
+`create-game-assets` for an existing asset library and `game-visuals` for visual
+acceptance. For a game revival or cross-agent handoff, use `game-loop`'s restart
+workflow before choosing the next specialist. A request for an engine connection does
+not prove that connection exists; verify the target before editing.
+
 ## Identify the target
 
 Use the file or subproject being discussed. Look for strong evidence there before scanning

@@ -44,6 +44,24 @@ because Forward+, Mobile and Compatibility differ in what they draw.
      writes `shots/f00000000.png` and up, which you can open and inspect. This draws with
      the Compatibility renderer, so judge Forward+ looks by asking the user for a screenshot.
 
+## Local world-building preflight
+
+For a requested local Godot build, verify the absolute project root and project name,
+installed executable/version (run its version command), renderer, asset read paths and
+allowed write root before edits. Use the configured Godot editor/MCP if available: prove
+it sees the intended project and can run and inspect a scene. Otherwise use the local
+Godot executable and available capture tools; do not pretend a connection exists.
+Keep the pinned project engine version (including 4.7.x) rather than silently upgrading
+to this skill's example baseline. Do not overwrite an archived project to start a new one.
+
+Keep imported source assets separate from editable scene instances. Use reusable
+PackedScenes for buildings, interiors and props, stable activity/interaction anchors,
+collision and navigation where needed. Render a small actual asset lab before constructing
+large scenes. Test the walkable floor, doors, slopes, cart clearance, camera occlusion and
+navmesh after dressing, not just the untextured blockout. Record headless import/smoke
+results separately from real graphical captures and manual playtest evidence. Export
+and launch a standalone target-platform build before calling a release candidate verified.
+
 ## Patterns
 
 ### 1. Sun and environment from code

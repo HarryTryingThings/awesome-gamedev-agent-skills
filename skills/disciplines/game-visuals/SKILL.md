@@ -52,6 +52,19 @@ When they ask for the look, use the approach that best serves the art, pace and 
 Keep the project's renderer unless a change is requested. A lighting feature can have
 a very different cost from a painted reflection.
 
+## Reference-driven environment acceptance
+
+For a world-building milestone, compare actual gameplay captures to the approved reference
+at the intended camera distance. Check composition, silhouette, proportions, material
+coherence, color/value hierarchy, grounded props, readable routes, focal landmarks and
+environmental storytelling. Use repeated fixed viewpoints at daylight, sunset and night,
+plus an interior and a moving gameplay view. Window and practical lights should match the
+time/activity; inspect for floating objects, terrain seams, light-source offsets,
+clipping, exposed world edges, flat illumination and overbright skies. Fix the worst
+observed defect first, rerender the same view, and retain before/after evidence. A reference
+image is a target, not a screenshot of the implementation; a headless check is not a
+visual pass. Stop expansion until the representative area meets its agreed visual gate.
+
 ## Verify
 
 Compare the same route with and without the change. Keep camera, exposure, time of day

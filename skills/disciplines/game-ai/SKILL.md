@@ -2,7 +2,7 @@
 name: game-ai
 description: >
   Designs engine-neutral enemy and NPC AI: picks FSM, behavior tree, utility or GOAP, and builds
-  perception, steering and A* pathfinding. Use for patrol and chase, "find a path to the player",
+  perception, steering and A* pathfinding. Use for NPC daily schedules, patrol and chase, "find a path to the player",
   agents stuck on corners or AI that sees through walls. Not for BT or utility code
   (`ai-behavior-trees-utility-ai`), Unreal AI (`unreal-behavior-trees`) or Unity NavMesh
   (`unity-navmesh`).
@@ -58,6 +58,21 @@ Start with the FSM; promote a state to a BT when its transitions stop fitting on
    - Stuck: run agents through the level headless and fail if any makes less than 0.5 units of
      progress toward its waypoint in 2 s.
    Then watch it with the path, current state and sight cone drawn on screen.
+
+## Living settlements and schedules
+
+Start with a few named actors that have reasons to move between functional locations,
+not a crowd wandering at random. A single world clock owns time; schedule data maps
+actor ID and time windows to stable location/activity IDs. One actor state owns current
+intent and arrival state; navigation consumes that intent, animation reflects actual
+activity, and journals query the same facts rather than keeping a second schedule.
+Opening hours and work/rest should agree with observable NPC activity. Reserve interaction
+points where required, account for travel time, and define interruption, blocked-path
+and missed-window fallback. Advance distant actors in coarse steps only when necessary;
+do not simulate every actor's physics across the entire map. Test morning/evening rollover,
+arrival, rest/time skips, unreachable destinations, save/resume and delivery to a moving
+recipient. Inspect several routines in actual play and distinguish authored schedules from
+verified navigation. Use a simple state machine before adding a general planner.
 
 ## Gotchas
 

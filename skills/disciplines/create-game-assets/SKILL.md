@@ -71,6 +71,25 @@ For an asset batch, adapt these steps to the project.
     a native-size gameplay capture. Record sources and licences. If a target device is
     unavailable, specify the checks that still need it.
 
+## Existing 3D asset libraries
+
+Before creating or buying replacements, audit the user-approved local asset roots and
+archived projects read-only. Index filenames/metadata first, deduplicate candidate packs,
+then inspect representative models rather than loading every binary into context. Record
+source, license and redistribution restrictions, engine import status, material/texture
+dependencies, scale, pivots, rigs/clips, collisions and visual family. Unknown rights are
+not release clearance. Do not publish raw third-party assets or buy anything without consent.
+
+For a reference-driven 3D game, create a small playable asset proving ground with candidate
+architecture, characters, props, vegetation and terrain under the intended camera and
+renderer. Compare day, dusk, night and interiors against supplied references at play size.
+Check texture completeness, scale, foot contact, animation, grounding and frame time.
+Choose one coherent family before decorating whole maps; fill only proven gaps. Use
+primitive meshes for temporary metrics/collision checks, not as final art when professional
+assets are available. Save the selected asset IDs, import recipes and screenshots so future
+agents can reproduce the result without re-auditing the library. If no suitable assets
+exist, report the specific missing categories and continue with reversible experiments.
+
 ## Choose the production path
 
 | Need | Default path |

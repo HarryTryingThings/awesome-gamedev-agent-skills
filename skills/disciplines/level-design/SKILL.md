@@ -2,7 +2,7 @@
 name: level-design
 description: >
   Engine-neutral level design with Godot checks: player metrics from the real controller, key and
-  ability gating with a soft-lock check, and pacing. Use when laying out a level or metroidvania
+  ability gating with a soft-lock check, and pacing. Use for open-world routes, living settlements, or laying out a level or metroidvania
   gates, or players get lost or a key sits behind its own door. Not for generation
   (`procedural-gen`), painting tiles (`godot-tilemap`, `unity-tilemap-2d`) or jump tuning
   (`platformer`).
@@ -25,6 +25,16 @@ reports, then dress. This skill is engine-neutral with Godot 4.7 checks. Paintin
 **Not this skill:** layout generators and dungeon algorithms (`procedural-gen`), jump and
 movement tuning (`platformer`, the engine movement skill), enemy behaviour in the space
 (`game-ai`), camera framing (`camera-systems`).
+
+## Open-world exception: build inside-out
+
+For a living settlement, open-world RPG, trading or delivery game, do not block out and
+dress an enormous map as one unit. First read [living-world design](references/living-world.md).
+Sketch the regional connectivity and reserve expansion seams cheaply, then build one
+representative functional place to target quality. Extend it into a street, district,
+settlement and regional route network in independently playable slices. The critical path
+workflow below remains useful for linear levels; for open worlds it is a set of optional
+journeys rather than a mandatory order.
 
 ## Core workflow
 

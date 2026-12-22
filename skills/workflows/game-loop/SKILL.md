@@ -3,7 +3,7 @@ name: game-loop
 description: >
   Builds a complete playable game from a short idea, or keeps playing and improving
   an existing game autonomously. Use for "make me a game", "surprise me with a game",
-  Game Loop, or repeated build, playtest and polish requests in any engine.
+  Game Loop, game revival, or repeated build, playtest and polish requests in any engine.
   Not for coding an update/render loop, one focused fix, a throwaway prototype
   (prototype-fast), a jam deadline (game-jam) or browser QA alone (web-game-playtest).
 ---
@@ -33,6 +33,18 @@ highlights on ripples. “Make the air sparkle” might mean drifting motes. Try
 motion. See [interpreting the brief](references/direction.md) for more examples. Use
 `game-visuals` for harder lighting choices if installed. Load a specialist only when
 it helps the current task. This skill works alone.
+
+## Restarting or handing off a substantial game
+
+When the user asks to revive, rebuild or run autonomously across sessions/agents, read
+[restart and handoff](references/restart-and-handoff.md) before modifying the project.
+Audit old code/assets and any sibling project read-only; keep the original intact.
+A fresh project is appropriate only when the old foundation is demonstrably more
+expensive to repair or the user approved a restart. Port validated components by
+contract, not by copying an entire second project. Use installed architecture/review
+skills where they add value; do not assume Pstack or any external tool is installed.
+Deliver independently playable increments, with explicit visual/gameplay gates and
+actual runtime evidence.
 
 ## Match the effort
 
