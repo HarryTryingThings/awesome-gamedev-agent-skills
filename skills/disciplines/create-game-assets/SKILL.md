@@ -90,6 +90,10 @@ assets are available. Save the selected asset IDs, import recipes and screenshot
 agents can reproduce the result without re-auditing the library. If no suitable assets
 exist, report the specific missing categories and continue with reversible experiments.
 
+For noninteractive architecture and distant scenery, consider the optional texture-first
+modeling method in [the 3D pipeline](references/three-d-pipeline.md). Use it only when
+it matches the approved art style and passes in-engine visual and gameplay checks.
+
 ## Choose the production path
 
 | Need | Default path |

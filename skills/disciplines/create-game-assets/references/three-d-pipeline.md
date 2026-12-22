@@ -38,6 +38,32 @@ family. An appealing render proves appearance only; it does not prove production
 - reuse materials/atlases where it reduces draw calls without harming iteration
 - validate normal-map orientation and compression in the target renderer
 
+## Optional texture-first architecture
+
+Ian Hubert's [Modeling Buildings in Blender](https://www.youtube.com/watch?v=v_ikG-u_6r0)
+is a useful reference for building simple geometry around an image/UV layout rather than
+modeling every small detail. Adapt the underlying method to the approved art style;
+the photographic look itself is not a requirement. For stylized games, use licensed
+or original hand-painted facade textures, trim sheets or atlases with matching palette,
+texel density and simplified detail. Avoid photographic textures in a flat-color or
+hand-painted world unless the art direction explicitly supports them.
+
+Use selectively for distant buildings, inaccessible facades, wall panels and small
+surface details. Add actual depth for corners, roofs, major beams, window recesses
+and any feature that changes the silhouette, casts a meaningful shadow or is seen
+from steep angles. Functional entrances, interiors, stairs, interactive doors and
+collision/navigation surfaces must be real usable geometry. Do not substitute a
+flat facade for an accessible building.
+
+Reuse suitable existing assets first. If a gap remains, compare one textured facade
+with a conventional modular mesh at the real camera distance and renderer. Inspect
+oblique angles, close approaches, UV distortion, repeated patterns, texture seams,
+day/night lighting, silhouettes and gameplay collision. Keep the simpler solution
+only if it meets the visual gate. Record actual mesh/texture memory and draw calls
+where profiling is available; fewer polygons alone do not prove better performance.
+Do not bake permanent photographic shadows into assets intended for changing light.
+Record texture provenance and use the same import and runtime checks as other meshes.
+
 ## Generated 3D caution
 
 If a tool can generate meshes, inspect the result with the same gates as an authored mesh. Never
